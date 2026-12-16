@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Junwei Zhang · 个人学术主页</title>
+<meta name="description" content="Junwei Zhang，清华大学基础医学院博士后。研究方向为蚊虫化学生态学与昆虫行为学。">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img width="43" height="43" src="mark.svg" alt="">Junwei Zhang<img width="43" height="43" src="mosquito.svg" alt=""></a>
+    <nav>
+      <a href="#about" aria-current="location" data-en="About">个人简介</a>
+      <a href="#papers" data-en="Publications">发表论文</a>
+      <a href="#career" data-en="Experience">学术经历</a>
+    </nav>
+    <button id="language" aria-label="Switch to English"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4" ry="9.4"/><path d="M3 12h18"/></svg><span data-en="中文">EN</span></button>
+  </div>
+</header>
+<main>
+<section id="about">
+ <div class="wrap profile">
+  <div class="bio">
+   <h1>Junwei Zhang</h1>
+   <div class="position"><span data-en="Postdoctoral Researcher">博士后</span><i></i><span data-en="School of Basic Medical Sciences, Tsinghua University">清华大学基础医学院</span></div>
+   <p class="intro" data-en="My research focuses on mosquito chemical ecology and insect behavior. During my PhD, I studied how parasitoid wasps use venom proteins to regulate host development and reduce competition between species. I also traced the evolutionary origins of the VID family of venom proteins.">我目前主要关注蚊虫化学生态学与昆虫行为学。博士期间，我研究了寄生蜂如何通过毒液蛋白调控寄主发育，从而缓解种间竞争，并解析了关键毒液蛋白 VID 的演化起源。</p>
+   <div class="links">
+    <a href="mailto:junweizhang@tsinghua.edu.cn"><svg viewBox="0 0 24 24"><rect x="2" y="4.6" width="20" height="14.8" rx="2.3"/><path d="m3 6 9 7 9-7"/></svg>junweizhang@tsinghua.edu.cn</a>
+    <a href="https://orcid.org/0000-0001-7912-8485" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" style="stroke:none;fill:currentColor"><circle cx="12" cy="12" r="12"/><path fill="#fff" fill-rule="evenodd" d="M6 8h1.6v10H6zm.8-3.8a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 1 1 0-2.2zM10 8h3.9c7.5 0 7.5 10 0 10H10zm1.6 1.45v7.1h2.2c5.3 0 5.3-7.1 0-7.1z"/></svg>ORCID</a>
+   </div>
+  </div>
+  <div class="plate">
+   <img class="mosquito" src="aedes.webp" alt="吸血后腹部饱满的雌蚊">
+   <div class="wasp-frame"><img class="wasp" src="field-sketch.webp" alt="停在叶缘的寄生蜂"></div>
+  </div>
+ </div>
+</section>
+<section id="papers" class="wrap block">
+ <div class="heading">
+  <div class="paper-count"><h2 data-en="Publications">发表论文</h2><span id="count" aria-live="polite"></span></div>
+  <div class="controls">
+   <label class="filter"><select id="role" aria-label="按作者身份筛选">
+    <option value="all" data-en="All roles">全部署名</option>
+    <option value="first" data-en="First/co-first author">第一作者/共同第一作者</option>
+    <option value="collab" data-en="Co-author">合作论文</option>
+   </select><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></label>
+   <label class="filter"><select id="year" aria-label="按发表年份筛选"><option value="all" data-en="All years">全部年份</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option></select><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></label>
+  </div>
+ </div>
+ <div id="results"></div>
+ <dialog id="cover-dialog" aria-labelledby="cover-name">
+  <form method="dialog"><button type="submit" aria-label="关闭" id="close-cover"><svg viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5"/></svg></button></form>
+  <div id="cover-content"></div>
+ </dialog>
+</section>
+<section id="career" class="wrap block">
+ <div class="heading"><h2 data-en="Academic Experience">学术经历</h2></div>
+ <div class="job"><time data-en="2026 – Present">2026 至今</time><h3 data-en="Tsinghua University">清华大学</h3><p data-en="Postdoctoral Researcher, School of Basic Medical Sciences">基础医学院 · 博士后</p></div>
+ <div class="job"><time>2021 – 2026</time><h3 data-en="Zhejiang University">浙江大学</h3><p data-en="PhD, Institute of Insect Sciences">昆虫科学研究所 · 硕博连读</p></div>
+ <div class="job"><time>2017 – 2021</time><h3 data-en="Northwest A&amp;F University">西北农林科技大学</h3><p data-en="Undergraduate studies in Plant Protection">植物保护 · 本科</p></div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Junwei Zhang</span><a href="#top" data-en="Back to top">返回顶部</a></div></footer>
+<script src="papers.js"></script>
+<script src="publications.js"></script>
+</body></html>
